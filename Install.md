@@ -38,7 +38,7 @@ installs tickets only.
 ### Skip base
 skip installing of the base game.
 
-### Skip Patch
+### Skip patch
 skip installing of the update.
 
 ### Skip dlc
