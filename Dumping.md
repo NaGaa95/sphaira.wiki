@@ -2,7 +2,7 @@
 
 sphaira supports the option to dump games via the Games menu.
 
-for adding your own custom locations, see the locations page on the wiki.
+for adding your own custom locations, see the [locations page on the wiki](https://github.com/ITotalJustice/sphaira/wiki/Locations).
 
 ## microSD card
 
