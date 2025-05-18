@@ -1,8 +1,19 @@
-## Options
-
-## Features
+# Install
 
 Supports nsp, xci. Also supports compressed archives, such as nsz and xcz (block and solid compression).
+
+---
+
+## Recommend clients
+
+- https://github.com/ITotalJustice/sphaira/blob/master/tools/usb_install_pc.py
+- https://github.com/fourminute/Fluffy
+- https://github.com/developersu/ns-usbloader
+
+Please note that while ns-usbloader is the easiest option, it is also the slowest option with roughly half the transfer speed
+compared to the other clients listed.
+
+---
 
 ## Options
 
