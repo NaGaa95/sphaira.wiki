@@ -17,9 +17,20 @@ port = 5000
 url = ftp://ftp.1fichier.com
 user = username
 pass = password
+
+[webdav]
+url = webdav://dav.servername.com/dav/uploads
+user = username
+pass = password
 ```
 
 the full list of supported protocols can be found [here](https://everything.curl.dev/protocols/curl.html).
+
+## Webdav
+
+webdav is supported, however the URL must start with `webdav://` rather than `https://`. This is used to detect that this host is webdav.
+
+Please ensure that the webdav URL has write permissions. Sphaira will create folders that it uploads, however it will *not* create folders that exist as part of the URL. Please ensure the folder (if any) that is part of the URL is writeable!
 
 ---
 
