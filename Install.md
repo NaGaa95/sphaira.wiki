@@ -4,7 +4,7 @@ Supports nsp, xci. Also supports compressed archives, such as nsz and xcz (block
 
 ---
 
-## Recommend clients
+## Recommend USB clients
 
 - https://github.com/ITotalJustice/sphaira/blob/master/tools/usb_install_pc.py
 - https://github.com/fourminute/Fluffy
